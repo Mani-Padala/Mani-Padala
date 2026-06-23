@@ -23,7 +23,7 @@ Targeting: **AI Lead · Applied AI Manager · AI Solutions Architect**
 
 ## Featured Projects
 
-### 🤖 [java2playwright](https://github.com/Mani-Padala/java2playwright) — AI-Powered Test Migration Agent
+### 🤖 [selenium2playwright](https://github.com/Mani-Padala/java2playwright) — AI-Powered Test Migration Agent
 > LLM-orchestrated agent that converts Java Selenium + Cucumber projects to Python Playwright + pytest-bdd automatically.
 
 - **Pattern learning** — reads a reference codebase and learns team conventions before converting
